@@ -1,4 +1,4 @@
-/Resilient-Fixed-Point-Dynamics-for-Embodied-AgentsWelcome to the Resilient-Fixed-Point-Dynamics-for-Embodied-Agents wiki!
+Resilient-Fixed-Point-Dynamics-for-Embodied-AgentsWelcome to the Resilient-Fixed-Point-Dynamics-for-Embodied-Agents wiki!
 # Resilient Fixed-Point Dynamics for Embodied Agents
 
 Welcome to the **Resilient-Fixed-Point-Dynamics-for-Embodied-Agents** wiki!
@@ -27,7 +27,7 @@ Together, they form a reproducible framework for analyzing stability, coherence,
 | **Resilient Dynamics** | Perturbations decay geometrically — stability is recovered in finite steps. |
 | **Embodied Implementation** | Compatible with physical or simulated agents via Python and ROS2 layers. |
 
----
+https://github.com/catsystemv2-crypto/Resilient-Fixed-Point-Dynamics-for-Embodied-Agents
 
 ## Theorem Summary
 
