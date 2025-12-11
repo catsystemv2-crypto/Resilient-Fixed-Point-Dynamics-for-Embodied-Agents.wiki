@@ -1,4 +1,4 @@
-Resilient-Fixed-Point-Dynamics-for-Embodied-AgentsWelcome to the Resilient-Fixed-Point-Dynamics-for-Embodied-Agents wiki!
+Welcome to the Resilient-Fixed-Point-Dynamics-for-Embodied-Agents wiki!
 # Resilient Fixed-Point Dynamics for Embodied Agents
 
  Welcome to the **Resilient-Fixed-Point-Dynamics-for-Embodied-Agents** wiki!
