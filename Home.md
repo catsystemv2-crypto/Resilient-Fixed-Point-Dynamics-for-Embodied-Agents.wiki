@@ -10,7 +10,7 @@ This project explores a provable model of *adaptive convergence* in embodied sys
 ## Overview
 
 The repository contains both:
-- A **runtime engine** implementing fixed-point adaptive dynamics (`EternalCore`, 77 lines).
+- A **runtime engine** implementing fixed-point adaptive dynamics (`EternalCore`, 44 lines).
 - A **https://github.com/catsystemv2-crypto/Resilient-Fixed-Point-Dynamics-for-Embodied-Agents** of convergence and invariance in the accompanying paper  
   
 
