@@ -12,7 +12,7 @@ This project explores a provable model of *adaptive convergence* in embodied sys
 The repository contains both:
 - A **runtime engine** implementing fixed-point adaptive dynamics (`EternalCore`, 77 lines).
 - A **https://github.com/catsystemv2-crypto/Resilient-Fixed-Point-Dynamics-for-Embodied-Agents** of convergence and invariance in the accompanying paper  
-  *[The Fixed-Point Theorem of Symmetric Convergence](../docs/Fixed-Point-Theorem-of-Symmetric-Convergence.tex)*.
+  
 
 Together, they form a reproducible framework for analyzing stability, coherence, and resilience in psycho-functional and robotic architectures.
 
