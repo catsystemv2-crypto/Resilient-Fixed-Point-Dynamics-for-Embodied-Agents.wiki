@@ -2,7 +2,7 @@ Welcome to the Resilient-Fixed-Point-Dynamics-for-Embodied-Agents wiki!
 # Resilient Fixed-Point Dynamics for Embodied Agents
 
 
-A provable model of *adaptive convergence* in embodied systems — a minimal Python implementation that demonstrates contraction-based homeostasis and resilient symmetry across cognitive and physical axes.
+A provable model of *adaptive convergence* in embodied systems - a minimal Python implementation that demonstrates contraction-based homeostasis and resilient symmetry across cognitive and physical axes.
 
 ---
 
