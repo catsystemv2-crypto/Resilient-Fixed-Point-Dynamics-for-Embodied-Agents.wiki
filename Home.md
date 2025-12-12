@@ -10,7 +10,7 @@ A provable model of *adaptive convergence* in embodied systems a minimal Python 
 
 The repository contains both:
 - A **runtime engine** implementing fixed-point adaptive dynamics (`EternalCore`, 41 lines).
-- A **https://github.com/catsystemv2-crypto/Resilient-Fixed-Point-Dynamics-for-Embodied-Agents** of convergence and invariance in the accompanying paper  
+-  **https://github.com/catsystemv2-crypto/Resilient-Fixed-Point-Dynamics-for-Embodied-Agents** of convergence and invariance in the accompanying paper  
   
 
 Together, they form a reproducible framework for analyzing stability, coherence, and resilience in psycho-functional and robotic architectures.
